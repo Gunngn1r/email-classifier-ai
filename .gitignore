@@ -1,5 +1,5 @@
 # Vercel
-.vercel
+.vercel/
 
 # Ambiente Virtual Python
 venv/
@@ -27,8 +27,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Arquivos temporários de teste
-test_copy.html
-
-# Arquivos antigos/backup
-README_old.md
+# Arquivos temporários
+*.tmp
+*.temp
+test_*.html
+diagrama_*.html
